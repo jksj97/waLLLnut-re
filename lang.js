@@ -317,7 +317,7 @@ function initHeroScroll() {
   const update = () => {
     if (!heroHeight) return;
     const rangeStart = heroTop;
-    const rangeEnd = heroTop + heroHeight * 0.8;
+    const rangeEnd = heroTop + heroHeight * 0.65;
     const rawDenominator = Math.max(rangeEnd - rangeStart, 1);
     const raw = (window.scrollY - rangeStart) / rawDenominator;
     const progress = clamp(raw, 0, 1);
