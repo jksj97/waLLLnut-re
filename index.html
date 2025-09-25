@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>waLLLnut | Private Computation Made Friendly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" />
+  <script defer src="lang.js"></script>
+</head>
+<body data-lang="en">
+  <header class="site-header" id="top">
+    <a class="brand" href="#home">
+      <div class="brand__mark" aria-hidden="true"><img src="./assect/logo-filled-01.svg" alt=""></div>
+    </a>
+
+    <div class="header-actions">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="sr-only" data-i18n="nav.menuLabel">Toggle navigation</span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#about" data-i18n="nav.about">About</a>
+        <a class="nav-link" href="#experience" data-i18n="nav.experience">Experience</a>
+        <a class="nav-link" href="#technology" data-i18n="nav.technology">Technology</a>
+        <a class="nav-link" href="#team" data-i18n="nav.team">Team Member</a>
+      </nav>
+
+      <button type="button" class="lang-toggle" aria-label="Toggle language" aria-pressed="false">
+        <span class="lang-toggle__track"></span>
+        <span class="lang-toggle__thumb" aria-hidden="true"></span>
+        <span class="lang-toggle__text lang-toggle__text--en">EN</span>
+        <span class="lang-toggle__text lang-toggle__text--ko">KO</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-banner" id="home" data-hero>
+      <div class="hero-banner__inner">
+        <div class="hero-banner__copy">
+          <p class="hero-banner__eyebrow" data-i18n="hero.eyebrow">Off-chain to on-chain. Privacy required.</p>
+          <h1 class="hero-banner__title" data-i18n="hero.title">We make it possible.</h1>
+          <p class="hero-banner__subtitle" data-i18n="hero.subtitle">
+            We build delightful privacy-preserving experiences so everyone can interact with Web3 without sacrificing data sovereignty.
+          </p>
+        </div>
+
+        <div class="hero-banner__cards slider slider--hero" data-slider>
+          <button type="button" class="slider-btn slider-btn--prev" data-slider-prev>
+            <span class="material-icons-outlined" aria-hidden="true">chevron_left</span>
+            <span class="sr-only" data-i18n="slider.prev">Previous slide</span>
+          </button>
+
+          <div class="hero-banner__cards-track drag-scroll" data-drag data-slider-track>
+            <article class="hero-card" data-card="solana">
+              <div class="hero-card__surface">
+                <div class="hero-card__intro">
+                  <span class="hero-card__label" data-i18n="hero.card1.label">With Solana</span>
+                </div>
+                <div class="hero-card__body">
+                  <h3 class="hero-card__heading" data-i18n="hero.card1.title">MiniNode</h3>
+                  <p class="hero-card__copy" data-i18n="hero.card1.body">
+                    A plug-and-play node with zero-knowledge messaging that slips into any chat or community.
+                  </p>
+                </div>
+                <img class="hero-card__illustration" src="./assect/sec01-card01.png" alt="" />
+              </div>
+            </article>
+            <article class="hero-card" data-card="users">
+              <div class="hero-card__surface">
+                <div class="hero-card__intro">
+                  <span class="hero-card__label" data-i18n="hero.card2.label">With Users</span>
+                </div>
+                <div class="hero-card__body">
+                  <h3 class="hero-card__heading" data-i18n="hero.card2.title">MixBase</h3>
+                  <p class="hero-card__copy" data-i18n="hero.card2.body">
+                    Private inference hub that lets teams deploy MPC pipelines with a single configuration file.
+                  </p>
+                </div>
+                <img class="hero-card__illustration" src="./assect/sec01-card02.png" alt="" />
+              </div>
+            </article>
+            <article class="hero-card" data-card="goal">
+              <div class="hero-card__surface">
+                <div class="hero-card__intro">
+                  <span class="hero-card__label" data-i18n="hero.card3.label">With Goal</span>
+                </div>
+                <div class="hero-card__body">
+                  <h3 class="hero-card__heading" data-i18n="hero.card3.title">MindShield</h3>
+                  <p class="hero-card__copy" data-i18n="hero.card3.body">
+                    A zero-data analytics workspace so creators can understand their audience while keeping trust.
+                  </p>
+                </div>
+                <img class="hero-card__illustration" src="./assect/sec01-card03.png" alt="" />
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="slider-btn slider-btn--next" data-slider-next>
+            <span class="material-icons-outlined" aria-hidden="true">chevron_right</span>
+            <span class="sr-only" data-i18n="slider.next">Next slide</span>
+          </button>
+        </div>
+
+        <p class="hero-banner__footnote" data-i18n="hero.footnote">WaLLLnut's vision is to ensure both "transparency" and "confidentiality" of data in the next-generation internet infrastructure.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__scribble">
+        <img class="about__scribble-img" src="./assect/sec02-title.png" alt="For a secure and private world" data-i18n-alt="about.scribble" />
+      </div>
+      <div class="about__cards">
+        <article class="note-card">
+          <h3 class="note-card__title" data-i18n="about.card1.title">We listen first.</h3>
+          <p class="note-card__body" data-i18n="about.card1.body">
+            Every release starts with on-site interviews and live-fire pilots. We translate real friction into polished flows.
+          </p>
+          <button type="button" class="note-card__dismiss" aria-label="Close">&times;</button>
+        </article>
+        <article class="note-card">
+          <h3 class="note-card__title" data-i18n="about.card2.title">We ship safety.</h3>
+          <p class="note-card__body" data-i18n="about.card2.body">
+            Encryption defaults on, explainability baked in, and human-centric approvals keep power with the user.
+          </p>
+          <button type="button" class="note-card__dismiss" aria-label="Close">&times;</button>
+        </article>
+        <article class="note-card">
+          <h3 class="note-card__title" data-i18n="about.card3.title">We play long-term.</h3>
+          <p class="note-card__body" data-i18n="about.card3.body">
+            Our prototypes become community standards by inviting partners into open governance from day one.
+          </p>
+          <button type="button" class="note-card__dismiss" aria-label="Close">&times;</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience__banner">
+        <h2 class="experience__title" data-i18n="experience.title">Our property is</h2>
+        <ul class="experience__list">
+          <li data-i18n="experience.item1">Each private state is deterministically encrypted under FHE16 and recorded on-chain</li>
+          <li data-i18n="experience.item2">Any state change can be verified by all network participants</li>
+          <li data-i18n="experience.item3">State disclosure is propagated across the network via a Threshold Decryption protocol</li>
+        </ul>
+      </div>
+
+      <div class="use-cases">
+        <div class="use-cases__header">
+          <h3 data-i18n="experience.usecases">Use cases</h3>
+          <div class="slider-hint" data-i18n="experience.drag">Drag to explore</div>
+        </div>
+        <div class="slider slider--cases" data-slider>
+          <button type="button" class="slider-btn slider-btn--prev" data-slider-prev>
+            <span class="material-icons-outlined" aria-hidden="true">chevron_left</span>
+            <span class="sr-only" data-i18n="slider.prev">Previous slide</span>
+          </button>
+
+          <div class="use-cases__track drag-scroll" data-drag data-slider-track>
+            <article class="use-card">
+              <img src="./assect/sec03-usecase-slide01.jpg" alt="">
+              <div class="card-text">
+                <h4 class="use-card__title" data-i18n="experience.case1.title">Private messaging inside V2P</h4>
+                <p class="use-card__body" data-i18n="experience.case1.body">
+                  Secure commuter networks where mobility data never leaves the enclave yet delivers real-time routing.
+                </p>
+              </div>
+            </article>
+            <article class="use-card">
+              <img src="./assect/sec03-usecase-slide02.png" alt="">
+              <div class="card-text">
+                <h4 class="use-card__title" data-i18n="experience.case2.title">MEV-resistant DeFi insights</h4>
+                <p class="use-card__body" data-i18n="experience.case2.body">
+                  Liquidity desks plug in predictive labels without leaking strategy or exposing counterparties.
+                </p>
+              </div>
+            </article>
+            <article class="use-card">
+              <img src="./assect/sec03-usecase-slide03.png" alt="">
+              <div class="card-text">
+                <h4 class="use-card__title" data-i18n="experience.case3.title">Data co-ops for creators</h4>
+                <p class="use-card__body" data-i18n="experience.case3.body">
+                  Fan-driven analytics with opt-in revenue splits and auditable privacy budgets.
+                </p>
+              </div>
+            </article>
+            <article class="use-card">
+              <img src="./assect/sec03-usecase-slide04.png" alt="">
+              <div class="card-text">
+                <h4 class="use-card__title" data-i18n="experience.case4.title">On-chain identity wallets</h4>
+                <p class="use-card__body" data-i18n="experience.case4.body">
+                  A living passport that proves membership and credentials without oversharing personal history.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="slider-btn slider-btn--next" data-slider-next>
+            <span class="material-icons-outlined" aria-hidden="true">chevron_right</span>
+            <span class="sr-only" data-i18n="slider.next">Next slide</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="technology" id="technology">
+      <div class="roadmap">
+        <h2 class="roadmap__title">
+          <img src="./assect/sec04-title.svg" alt="We go forward." data-i18n-alt="roadmap.title" />
+        </h2>
+        <ol class="roadmap__list">
+          <li class="roadmap__item">
+            <time class="roadmap__date">
+              <img src="./assect/sec04-date01.svg" alt="Dec 2023" data-i18n-alt="roadmap.stage1.date" />
+              <span class="sr-only" data-i18n="roadmap.stage1.date">Dec 2023</span>
+            </time>
+            <p class="roadmap__body" data-i18n="roadmap.stage1.body">Launch deterministic FHE-based bootstrap module.</p>
+          </li>
+          <li class="roadmap__item">
+            <time class="roadmap__date">
+              <img src="./assect/sec04-date02.svg" alt="Jul 2024" data-i18n-alt="roadmap.stage2.date" />
+              <span class="sr-only" data-i18n="roadmap.stage2.date">Jul 2024</span>
+            </time>
+            <p class="roadmap__body" data-i18n="roadmap.stage2.body">Ship community-safe MPC toolkit with adaptive verification.</p>
+          </li>
+          <li class="roadmap__item">
+            <time class="roadmap__date">
+              <img src="./assect/sec04-date03.svg" alt="Mar 2025" data-i18n-alt="roadmap.stage3.date" />
+              <span class="sr-only" data-i18n="roadmap.stage3.date">Mar 2025</span>
+            </time>
+            <p class="roadmap__body" data-i18n="roadmap.stage3.body">Open the privacy SDK and governance lab to partners.</p>
+          </li>
+        </ol>
+      </div>
+
+      <article class="technology__feature">
+        <header class="technology__header">
+          <p class="technology__eyebrow" data-i18n="technology.eyebrow">Our technology</p>
+          <h3 class="technology__title" data-i18n="technology.title">Deterministic FHE16-based ultra-low-latency bootstrapping</h3>
+        </header>
+        <p class="technology__body" data-i18n="technology.body">
+          A full-stack cryptographic pipeline that accelerates modern FHE execution through deterministic scheduling, cascading caching, and GPU-aligned gate design. Developers drop in familiar APIs while achieving production-ready throughput without leaking intermediate values.
+        </p>
+        <a class="technology__cta" href="#" data-i18n="technology.cta">Read technical brief</a>
+      </article>
+    </section>
+
+    <section class="team" id="team">
+      <h2 class="team__title" data-i18n="team.title">Our people</h2>
+      <p class="team__subtitle" data-i18n="team.subtitle">
+        Multidisciplinary dreamers building the safest path to collaborative computing.
+      </p>
+      <div class="team__grid">
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">SG</div>
+          <h3 class="teammate__name" data-i18n="team.member1.name">Seonghun Lee</h3>
+          <p class="teammate__role" data-i18n="team.member1.role">CEO · PhD in Electronic Engineering</p>
+        </article>
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">DK</div>
+          <h3 class="teammate__name" data-i18n="team.member2.name">Donghyuk Kim</h3>
+          <p class="teammate__role" data-i18n="team.member2.role">CTO · Wireless communication systems</p>
+        </article>
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">DJ</div>
+          <h3 class="teammate__name" data-i18n="team.member3.name">Dong-joon Shin</h3>
+          <p class="teammate__role" data-i18n="team.member3.role">COO · Industrial AI manufacturing</p>
+        </article>
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">YH</div>
+          <h3 class="teammate__name" data-i18n="team.member4.name">Yunseok Han</h3>
+          <p class="teammate__role" data-i18n="team.member4.role">Lead Researcher · Electronics experience</p>
+        </article>
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">YG</div>
+          <h3 class="teammate__name" data-i18n="team.member5.name">Youngmin Kim</h3>
+          <p class="teammate__role" data-i18n="team.member5.role">Cryptographer · Secure networks</p>
+        </article>
+        <article class="teammate">
+          <div class="teammate__avatar" aria-hidden="true">DS</div>
+          <h3 class="teammate__name" data-i18n="team.member6.name">Din Shin</h3>
+          <p class="teammate__role" data-i18n="team.member6.role">Product · Applied design research</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__brand">waLLLnut</div>
+    <p class="footer__body" data-i18n="footer.tagline">waLLLnut leads the FHE frontier.</p>
+    <small class="footer__copyright" data-i18n="footer.copyright">© 2025 waLLLnut. Crafted with privacy in mind.</small>
+  </footer>
+</body>
+</html>
+
+
